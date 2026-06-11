@@ -1,0 +1,14 @@
+C:\Users\Asus\Desktop\c# hm 5 day\obj\Debug\net10.0\c# hm 5 day.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus\Desktop\c# hm 5 day\obj\Debug\net10.0\c# hm 5 day.AssemblyInfoInputs.cache
+C:\Users\Asus\Desktop\c# hm 5 day\obj\Debug\net10.0\c# hm 5 day.AssemblyInfo.cs
+C:\Users\Asus\Desktop\c# hm 5 day\obj\Debug\net10.0\c# hm 5 day.csproj.CoreCompileInputs.cache
+C:\Users\Asus\Desktop\c# hm 5 day\bin\Debug\net10.0\c# hm 5 day.exe
+C:\Users\Asus\Desktop\c# hm 5 day\bin\Debug\net10.0\c# hm 5 day.deps.json
+C:\Users\Asus\Desktop\c# hm 5 day\bin\Debug\net10.0\c# hm 5 day.runtimeconfig.json
+C:\Users\Asus\Desktop\c# hm 5 day\bin\Debug\net10.0\c# hm 5 day.dll
+C:\Users\Asus\Desktop\c# hm 5 day\bin\Debug\net10.0\c# hm 5 day.pdb
+C:\Users\Asus\Desktop\c# hm 5 day\obj\Debug\net10.0\c# hm 5 day.dll
+C:\Users\Asus\Desktop\c# hm 5 day\obj\Debug\net10.0\refint\c# hm 5 day.dll
+C:\Users\Asus\Desktop\c# hm 5 day\obj\Debug\net10.0\c# hm 5 day.pdb
+C:\Users\Asus\Desktop\c# hm 5 day\obj\Debug\net10.0\c# hm 5 day.genruntimeconfig.cache
+C:\Users\Asus\Desktop\c# hm 5 day\obj\Debug\net10.0\ref\c# hm 5 day.dll
